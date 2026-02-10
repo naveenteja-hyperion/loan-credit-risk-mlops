@@ -55,29 +55,6 @@ Docker & Docker Compose
 
 ---
 
-## 📁 Project Structure
-
-```
-loan-credit-risk-mlops/
-│
-├── src/
-│   ├── api/                 # FastAPI inference service
-│   ├── data_ingestion/      # Raw data loading
-│   ├── data_validation/     # Schema & quality checks
-│   ├── feature_engineering/ # Feature transformations
-│   ├── training/            # Model training + MLflow
-│   ├── evaluation/          # Metrics calculation
-│   └── utils/               # Logging utilities
-│
-├── models/                  # Saved models & registry
-├── data/                    # Raw / processed data
-├── logs/                    # Application logs
-├── Dockerfile
-├── docker-compose.yml
-├── requirements.txt
-└── README.md
-```
-
 ---
 
 ## 🔥 Key Features
