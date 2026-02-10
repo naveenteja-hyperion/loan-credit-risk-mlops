@@ -1,0 +1,21 @@
+columns:
+  Loan_ID: object
+  Gender: object
+  Married: object
+  Dependents: object
+  Education: object
+  Self_Employed: object
+  ApplicantIncome: int
+  CoapplicantIncome: float
+  LoanAmount: float
+  Loan_Amount_Term: float
+  Credit_History: float
+  Property_Area: object
+  Loan_Status: object
+
+target_column: Loan_Status
+
+critical_columns:
+  - ApplicantIncome
+  - LoanAmount
+  - Credit_History

@@ -1,0 +1,20 @@
+numerical_columns:
+  - ApplicantIncome
+  - CoapplicantIncome
+  - LoanAmount
+  - Loan_Amount_Term
+  - Credit_History
+
+categorical_columns:
+  - Gender
+  - Married
+  - Dependents
+  - Education
+  - Self_Employed
+  - Property_Area
+
+target_column: Loan_Status
+
+missing_value_strategy:
+  numerical: median
+  categorical: mode
